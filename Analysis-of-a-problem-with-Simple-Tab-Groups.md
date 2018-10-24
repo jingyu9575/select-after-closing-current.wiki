@@ -1,5 +1,7 @@
 **Update**: This issue is promptly fixed in Simple Tab Groups by Drive4ik.
 
+---
+
 This extension has a problem when used with another extension "Simple Tab Groups" by Drive4ik.
 
 From the [bug report](https://addons.mozilla.org/firefox/addon/select-after-closing-current/reviews/1208712/):
